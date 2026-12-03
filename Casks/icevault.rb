@@ -2,8 +2,8 @@
 cask "icevault" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.19"
-  sha256 arm: "d062c978200acb064b7f9c395dacf7d7d8736c81603557a83d546ee32387a333", intel: "c49da3b62c23d2dd88a0cdc5895dac780ac8a99c04e00de99092c70ec3ae59af"
+  version "0.2.0"
+  sha256 arm: "22c8d04ced094d3148fe1765c7565cbe25c5b14450e6991100dd2413a2693770", intel: "e7877e31cbecdb5404e3418379b3f1ba7cefcc62bad815881be1eb627cce87d1"
 
   url "https://github.com/lydakis/icevault/releases/download/v#{version}/IceVault-#{version}-macos-#{arch}.dmg"
   name "IceVault"
